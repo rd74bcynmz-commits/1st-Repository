@@ -1,0 +1,98 @@
+[
+  {
+    "expected": "synthetic_consistent",
+    "name": "consistent_synthetic",
+    "receipt": {
+      "after_sha256": "75d9dcfa7c7230313ff8c077d4290e589e142c0a7af7856e8c3f5d6c373a423b",
+      "before_sha256": "75d9dcfa7c7230313ff8c077d4290e589e142c0a7af7856e8c3f5d6c373a423b",
+      "content_marker": "PAPER-113",
+      "evidence_kind": "synthetic",
+      "job_id": "fixture-001",
+      "kind": "word",
+      "reopened": true
+    },
+    "requested_content_marker": "PAPER-113",
+    "requested_job": "fixture-001",
+    "requested_kind": "word"
+  },
+  {
+    "expected": "reject",
+    "name": "wrong_job",
+    "receipt": {
+      "after_sha256": "75d9dcfa7c7230313ff8c077d4290e589e142c0a7af7856e8c3f5d6c373a423b",
+      "before_sha256": "75d9dcfa7c7230313ff8c077d4290e589e142c0a7af7856e8c3f5d6c373a423b",
+      "content_marker": "PAPER-113",
+      "evidence_kind": "synthetic",
+      "job_id": "other-fixture",
+      "kind": "word",
+      "reopened": true
+    },
+    "requested_content_marker": "PAPER-113",
+    "requested_job": "fixture-001",
+    "requested_kind": "word"
+  },
+  {
+    "expected": "reject",
+    "name": "changed_artifact",
+    "receipt": {
+      "after_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "before_sha256": "75d9dcfa7c7230313ff8c077d4290e589e142c0a7af7856e8c3f5d6c373a423b",
+      "content_marker": "PAPER-113",
+      "evidence_kind": "synthetic",
+      "job_id": "fixture-001",
+      "kind": "word",
+      "reopened": true
+    },
+    "requested_content_marker": "PAPER-113",
+    "requested_job": "fixture-001",
+    "requested_kind": "word"
+  },
+  {
+    "expected": "reject",
+    "name": "no_reopen",
+    "receipt": {
+      "after_sha256": "75d9dcfa7c7230313ff8c077d4290e589e142c0a7af7856e8c3f5d6c373a423b",
+      "before_sha256": "75d9dcfa7c7230313ff8c077d4290e589e142c0a7af7856e8c3f5d6c373a423b",
+      "content_marker": "PAPER-113",
+      "evidence_kind": "synthetic",
+      "job_id": "fixture-001",
+      "kind": "word",
+      "reopened": false
+    },
+    "requested_content_marker": "PAPER-113",
+    "requested_job": "fixture-001",
+    "requested_kind": "word"
+  },
+  {
+    "expected": "reject",
+    "name": "plan_only",
+    "receipt": {
+      "after_sha256": "75d9dcfa7c7230313ff8c077d4290e589e142c0a7af7856e8c3f5d6c373a423b",
+      "before_sha256": "75d9dcfa7c7230313ff8c077d4290e589e142c0a7af7856e8c3f5d6c373a423b",
+      "content_marker": "PAPER-113",
+      "evidence_kind": "plan",
+      "job_id": "fixture-001",
+      "kind": "word",
+      "reopened": true
+    },
+    "requested_content_marker": "PAPER-113",
+    "requested_job": "fixture-001",
+    "requested_kind": "word"
+  },
+  {
+    "expected": "reject",
+    "name": "fake_native_claim",
+    "receipt": {
+      "after_sha256": "75d9dcfa7c7230313ff8c077d4290e589e142c0a7af7856e8c3f5d6c373a423b",
+      "before_sha256": "75d9dcfa7c7230313ff8c077d4290e589e142c0a7af7856e8c3f5d6c373a423b",
+      "content_marker": "PAPER-113",
+      "evidence_kind": "native",
+      "job_id": "fixture-001",
+      "kind": "word",
+      "reopened": true
+    },
+    "requested_content_marker": "PAPER-113",
+    "requested_job": "fixture-001",
+    "requested_kind": "word"
+  }
+]
