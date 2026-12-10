@@ -1,0 +1,37 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify seed
+        working-directory: r4-42-checker
+        run: python verify_seed.py
+
+      - name: Run checker
+        working-directory: r4-42-checker
+        run: python -B r4_42_checker.py --cases cases.json --fixture fixture.bin
+
+      - name: Unit tests
+        working-directory: r4-42-checker
+        run: python -m unittest -v test_r4_42
